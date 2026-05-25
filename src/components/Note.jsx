@@ -32,7 +32,7 @@ const Note = ({ note, deleteNote }) => {
 
       <button
         onClick={() => deleteNote(note.id)}
-        className="mt-3 text red-500 cursor-pointer transition hover:text-red-700"
+        className="mt-3 text-red-500 border border-gray-300 rounded-md px-4 py-2 cursor-pointer transition hover:text-red-700 hover:bg-purple-400 hover:text-white"
       >
         Delete
       </button>
